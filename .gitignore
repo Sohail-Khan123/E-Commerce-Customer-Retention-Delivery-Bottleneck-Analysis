@@ -1,0 +1,5 @@
+data/
+submission/
+.venv/
+__pycache__/
+.ipynb_checkpoints/

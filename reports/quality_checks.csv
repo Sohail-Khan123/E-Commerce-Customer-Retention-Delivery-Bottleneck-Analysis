@@ -1,0 +1,8 @@
+check,rows
+items without order,0
+payments without order,0
+orders without customer identity,0
+negative handling,166
+negative transit,23
+negative duration,0
+orders with several sellers,1278

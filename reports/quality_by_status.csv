@@ -1,0 +1,9 @@
+order_status,orders,actual_deliveries,eligible_delays,eligible_handling,eligible_transit,scored
+delivered,96478,96470,96470,96311,96446,95832
+shipped,1107,0,0,0,0,1032
+canceled,625,6,0,0,0,605
+unavailable,609,0,0,0,0,595
+invoiced,314,0,0,0,0,309
+processing,301,0,0,0,0,295
+created,5,0,0,0,0,3
+approved,2,0,0,0,0,2
